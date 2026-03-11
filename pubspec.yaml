@@ -1,0 +1,36 @@
+name: projeto01
+description: "A new Flutter project for Stranger Things Treasure Hunt."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ícones padrão do iOS
+  cupertino_icons: ^1.0.8
+
+  # Pacote para as fontes do Google (Stranger Things style)
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Regras de boas práticas de código
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Configuração dos assets (imagens)
+  # Certifique-se de que a imagem está na pasta: assets/images/fundo_tela.jpg
+  #assets:
+    #- assets/images/fundo_tela.jpg
+
+  # Se você quiser adicionar fontes específicas baixadas manualmente,
+  # você as adicionaria na seção 'fonts' abaixo.
