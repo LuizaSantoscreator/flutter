@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// --- 1. TELA DE CADASTRO ---
+
 class CadastroScreen extends StatelessWidget {
   const CadastroScreen({super.key});
 
@@ -50,7 +50,7 @@ class CadastroScreen extends StatelessWidget {
   }
 }
 
-// --- 2. TELA DE LOGIN ---
+
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
@@ -80,7 +80,6 @@ class LoginScreen extends StatelessWidget {
   }
 }
 
-// --- 3. TELA HOME (ÁLBUNS BLACKPINK) ---
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -90,18 +89,18 @@ class HomeScreen extends StatelessWidget {
       backgroundColor: Colors.black,
       body: Stack(
         children: [
-          _buildBackground(), // Mantém o fundo com as artes de música
+          _buildBackground(), 
           SingleChildScrollView(
             child: Column(
               children: [
                 const SizedBox(height: 60),
-                // Logo no topo
+                
                 Text(
                   '--- Music',
                   style: GoogleFonts.inter(color: Colors.white, fontSize: 40, fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 30),
-                // Grid das Capas dos Álbuns (2x2)
+                
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 20),
                   child: GridView.count(
@@ -111,7 +110,7 @@ class HomeScreen extends StatelessWidget {
                     crossAxisSpacing: 15,
                     mainAxisSpacing: 15,
                     children: [
-                      _buildAlbumCover('assets/images/lisa.jpg'), // Substitua pelos seus assets
+                      _buildAlbumCover('assets/images/lisa.jpg'), 
                       _buildAlbumCover('assets/images/jennie.jpg'),
                       _buildAlbumCover('assets/images/jisoo.jpg'),
                       _buildAlbumCover('assets/images/rose.jpg'),
@@ -119,7 +118,7 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 30),
-                // Texto Descritivo
+                
                 Container(
                   margin: const EdgeInsets.symmetric(horizontal: 20),
                   padding: const EdgeInsets.all(20),
@@ -131,7 +130,7 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 30),
-                // Botão Conhecer Mais
+                
                 ElevatedButton(
                   onPressed: () {},
                   style: ElevatedButton.styleFrom(
@@ -161,7 +160,7 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-// --- COMPONENTES AUXILIARES (REUTILIZÁVEIS) ---
+
 
 Widget _buildBackground() {
   return Container(
