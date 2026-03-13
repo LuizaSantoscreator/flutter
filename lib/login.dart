@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'onboarding.dart'; // Importante para o botão saber para onde ir
+import 'onboarding.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -10,7 +10,7 @@ class LoginScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          _buildBackground(), // Função de estilo repetida aqui para funcionar
+          _buildBackground(),
           Center(
             child: _buildCard(
               title: 'LOGIN',
@@ -22,7 +22,7 @@ class LoginScreen extends StatelessWidget {
                 _buildButton('ENTRAR', () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => const HomeScreen()), // Mude para HomeScreen
+                  MaterialPageRoute(builder: (context) => const HomeScreen()), 
                 );
               }),
               ],
@@ -33,8 +33,7 @@ class LoginScreen extends StatelessWidget {
     );
   }
 
-  // --- REPETINDO OS COMPONENTES DE ESTILO PARA O ARQUIVO FUNCIONAR ---
-  // (Dica: Mais tarde podemos colocar isso em um arquivo único para não repetir)
+  
 
   Widget _buildBackground() {
     return Container(
