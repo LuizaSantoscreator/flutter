@@ -13,13 +13,13 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Stranger Things Project',
-      // Definimos a tela de Cadastro como a inicial
+      
       home: const CadastroScreen(),
     );
   }
 }
 
-// --- TELA DE CADASTRO ---
+
 class CadastroScreen extends StatelessWidget {
   const CadastroScreen({super.key});
 
@@ -28,7 +28,7 @@ class CadastroScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          // Fundo (Certifique-se que o arquivo existe em assets/images/)
+          
           Container(
             width: double.infinity,
             height: double.infinity,
@@ -66,7 +66,7 @@ class CadastroScreen extends StatelessWidget {
                   _buildField('Senha'),
                   const SizedBox(height: 30),
                   
-                  // BOTÃO CADASTRAR -> VAI PARA LOGIN
+                  
                   SizedBox(
                     width: double.infinity,
                     height: 45,
@@ -103,7 +103,7 @@ class CadastroScreen extends StatelessWidget {
   }
 }
 
-// --- TELA DE LOGIN ---
+
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
@@ -147,7 +147,7 @@ class LoginScreen extends StatelessWidget {
                   _buildFieldLogin('Senha'),
                   const SizedBox(height: 30),
                   
-                  // BOTÃO ENTRAR -> VAI PARA O JOGO (ESBOÇO)
+                 
                   SizedBox(
                     width: 150,
                     height: 45,
